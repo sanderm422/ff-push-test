@@ -1,0 +1,9 @@
+name: verify
+on: [push]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: verify (no-op)
+        run: echo "verified ${{ github.sha }}"
